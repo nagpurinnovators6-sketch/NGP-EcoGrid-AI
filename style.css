@@ -1,0 +1,46 @@
+:root {
+    --bg-dark: #020617;
+    --panel-bg: #0f172a;
+    --bio-green: #10b981;
+    --toxic-orange: #f97316;
+    --alert-red: #ef4444;
+    --text-light: #f1f5f9;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; font-weight: bold; }
+body { background-color: var(--bg-dark); color: var(--text-light); }
+.container { width: 95%; max-width: 1300px; margin: auto; padding: 20px; }
+
+header { background: #010409; padding: 20px 0; border-bottom: 3px solid var(--bio-green); }
+.header-flex { display: flex; justify-content: space-between; align-items: center; }
+
+.tag { 
+    background: linear-gradient(135deg, #1e293b, #334155); 
+    color: var(--bio-green); 
+    border: 1px solid var(--bio-green);
+    padding: 6px 16px; 
+    border-radius: 4px; 
+    font-size: 11px; 
+    letter-spacing: 1px;
+}
+
+main { display: grid; grid-template-columns: 1fr 1.3fr; gap: 30px; margin-top: 30px; }
+@media(max-width: 900px) { main { grid-template-columns: 1fr; } }
+
+form, .control-panel, .grid-panel { background: var(--panel-bg); padding: 25px; border-radius: 8px; border: 1px solid #1e293b; box-shadow: 0 4px 20px rgba(0,0,0,0.3); }
+h2 { margin-bottom: 20px; color: var(--bio-green); font-size: 20px; border-bottom: 1px solid #1e293b; padding-bottom: 10px; }
+
+label { display: block; margin-bottom: 8px; color: #94a3b8; font-size: 14px; }
+input, select { width: 100%; padding: 12px; margin-bottom: 25px; background: #020617; border: 1px solid #334155; color: var(--bio-green); border-radius: 4px; }
+
+.btn-intercept { background: linear-gradient(135deg, var(--bio-green), #059669); color: white; padding: 15px; border: none; border-radius: 4px; font-size: 15px; width: 100%; cursor: pointer; text-transform: uppercase; letter-spacing: 0.5px; }
+.btn-intercept:hover { box-shadow: 0 0 15px var(--bio-green); transform: translateY(-1px); }
+
+.lake-grid { display: grid; grid-template-columns: 1fr; gap: 15px; }
+.lake-card { background: #020617; padding: 20px; border-radius: 6px; border-left: 6px solid var(--bio-green); transition: 0.4s; }
+.alert-box { margin-top: 25px; padding: 20px; background: #2d1610; border: 1px dashed var(--toxic-orange); color: #ffedd5; line-height: 1.6; border-radius: 6px; }
+.hidden { display: none; }
+
+.lake-critical { border-left-color: var(--alert-red); background: #220c10; animation: ecoPulse 1.5s infinite; }
+@keyframes ecoPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.3); } 50% { box-shadow: 0 0 0 8px rgba(239, 68, 68, 0); } }
+footer { text-align: center; margin-top: 40px; color: #475569; font-size: 13px; }

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagpur EcoGrid - AI Lake Protection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div>
+                <h1>💧 NGP-EcoGrid Automatic Interceptor </h1>
+                <p>Automatic Sewage Interceptor & Ecological Protection Council for Nagpur Lakes</p>
+            </div>
+            <div class="tag">NMC ENV-DATA COMMAND CELL</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Left Column: Sewage Inflow Simulator -->
+        <section class="control-panel">
+            <h2>Simulate Sewage Contamination</h2>
+            <form id="ecoForm">
+                <label for="lakeSelect">Select Vulnerable Nagpur Lake Grid:</label>
+                <select id="lakeSelect" required>
+                    <option value="">-- Select Lake Grid --</option>
+                    <option value="LK-01">Futala Lake (Musical Fountain Grid)</option>
+                    <option value="LK-02">Gandhisagar Lake (City Core)</option>
+                    <option value="LK-03">Ambazari Lake Reservoir</option>
+                </select>
+
+                <label for="toxicityInput">Simulate Inflow Toxicity (TDS/PPM):</label>
+                <input type="number" id="toxicityInput" value="850" min="100" max="2500" required>
+
+                <button type="submit" class="btn-intercept">⚡ Activate AI Bio-Shield Interception</button>
+            </form>
+
+            <div id="ecoAlertBox" class="alert-box hidden">
+                <h3>AI Environmental Action Deployment:</h3>
+                <p id="ecoLog">Monitoring biochemical water arrays...</p>
+            </div>
+        </section>
+
+        <!-- Right Column: Live Lake Network Grid Monitor -->
+        <section class="grid-panel">
+            <h2>Nagpur Lake Ecosystem Telemetry Grid</h2>
+            <div class="lake-grid" id="lakeContainer">
+                <!-- Lake cards will be rendered dynamically via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nagpur Smart City Mission | EcoGrid Infrastructure Lab</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
